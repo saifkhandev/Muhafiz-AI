@@ -519,7 +519,7 @@ Built for the **Alibaba AI Hackathon - Karachi Regional Round**.
 
 ## Acknowledgments
 
-- **Alibaba AI Hackathon - Karachi Regional Round** for the challenge and platform
+- **Alibaba AI Hackathon 2026** for the challenge and platform
 - **[SYSTRAN](https://github.com/SYSTRAN/faster-whisper)** for faster-whisper
 - The open-source community behind **scikit-learn, FastAPI, Next.js, React, Framer Motion, and Tailwind CSS**
 
@@ -527,4 +527,4 @@ Built for the **Alibaba AI Hackathon - Karachi Regional Round**.
 
 ## License
 
-Released under the **MIT License** - see the [LICENSE](./LICENSE) file for details.
+Released under the **proprietary licence** - see the [LICENSE](./LICENSE) file for details.
